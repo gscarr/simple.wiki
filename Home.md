@@ -1,2 +1,2 @@
 Welcome to the simple wiki!
-Nothing useful yet
+Nothing useful yet. Been meaning to dive into git forever!
